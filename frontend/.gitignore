@@ -1,0 +1,15 @@
+# Dependencies (Itha upload panna koodathu)
+node_modules/
+
+# Environment variables (Security-ku idhu mukkiyam)
+.env
+
+# Build files
+dist/
+build/
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
+
+
